@@ -1,0 +1,14 @@
+node_modules/
+dist/
+shots/
+.cache/
+__pycache__/
+*.zip
+shots-before*/
+data/model.joblib
+.env*
+.venv/
+venv/
+.DS_Store
+.vercel/
+.claude/
